@@ -1,0 +1,22 @@
+# vendor/bin/pest tests/Browser/FalhaProvocadaTest.php --trace --ci  —  falha provocada de propósito
+
+
+   FAIL  Tests\Browser\FalhaProvocadaTest
+  ⨯ falha provocada: espera um texto que não existe na tela de login                                             8.26s  
+  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────  
+   FAILED  Tests\Browser\FalhaProvocadaTest > falha provocada: espera um texto que não existe na tela de login          
+  Expected to see text [Bem-vindo ao Nossas Contas] on the page initially with the url [http://127.0.0.1:52698/login], but it was not found or not visible. A screenshot of the page has been saved to [Tests/Browser/Screenshots/falha_provocada__espera_um_texto_que_não_existe_na_tela_de_login]. A trace of the test has been saved to [docs/testes-e2e/evidencias/trace/falha-provocada-trace.zip (copiado de tests/Browser/Traces)], view it with: npx playwright show-trace docs/testes-e2e/evidencias/trace/falha-provocada-trace.zip (copiado de tests/Browser/Traces)
+
+  at tests\Browser\FalhaProvocadaTest.php:9
+      5▕ | espera um texto que não existe na tela de login, para mostrar como o Pest
+      6▕ | reporta a falha e gera o trace do Playwright.
+      7▕ */
+      8▕ test('falha provocada: espera um texto que não existe na tela de login', function () {
+  ➜   9▕     visit('/login')->assertSee('Bem-vindo ao Nossas Contas');
+     10▕ });
+     11▕
+
+
+  Tests:    1 failed (0 assertions)
+  Duration: 9.99s
+

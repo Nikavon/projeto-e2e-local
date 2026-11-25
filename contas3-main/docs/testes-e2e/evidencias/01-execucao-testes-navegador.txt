@@ -1,0 +1,14 @@
+# vendor/bin/pest tests/Browser  —  2026-11-20 23:35
+# PHP 8.5.13 · Pest 5.3.7 · Playwright 1.65.1 · Windows 11
+
+
+   PASS  Tests\Browser\LoginTest
+  ✓ a user can sign in through the login page                                                                    2.82s  
+
+   PASS  Tests\Browser\TransactionsTest
+  ✓ a signed-in user can add a transaction and then see it in the list                                           2.09s  
+  ✓ a transaction without a description is rejected and nothing is saved                                         1.79s  
+
+  Tests:    3 passed (21 assertions)
+  Duration: 8.47s
+

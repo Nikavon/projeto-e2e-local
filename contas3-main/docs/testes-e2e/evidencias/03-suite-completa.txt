@@ -1,0 +1,10 @@
+# composer test  (Pint + suíte completa: Feature + Unit + Browser)  —  2026-11-20 23:36
+
+{"tool":"pint","result":"passed"}
+   PASS  Tests\Browser\TransactionsTest
+  ✓ a signed-in user can add a transaction and then see it in the list                                           1.91s  
+  ✓ a transaction without a description is rejected and nothing is saved                                         2.16s  
+
+  Tests:    2 skipped, 316 passed (819 assertions)
+  Duration: 34.78s
+
